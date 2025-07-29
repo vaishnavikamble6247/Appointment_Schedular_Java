@@ -1,0 +1,57 @@
+CREATE DATABASE appointment_db;
+
+USE appointment_db;
+
+CREATE TABLE appointments (
+    appointment_id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100),
+    professional_type VARCHAR(50),
+    appointment_date DATE,
+    time_slot VARCHAR(20)
+);
+
+SELECT * FROM appointments;
+
+USE appointment_db;
+
+
+ALTER TABLE users ADD username VARCHAR(50) AFTER name;
+
+drop table users;
+
+SELECT * FROM users;
+ALTER TABLE users DROP COLUMN username;
+
+CREATE TABLE users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(50) NOT NULL,
+    password VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL
+);
+
+ALTER TABLE users ADD COLUMN name VARCHAR(100);
+ALTER TABLE users ADD COLUMN phone_number VARCHAR(20);
+
+
+
+
+CREATE TABLE users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(100) NOT NULL,
+    password VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL,
+    phone VARCHAR(20),
+    email_password VARCHAR(100)
+);
+DROP TABLE appointments;
+CREATE TABLE appointments (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(100),
+    professional_type VARCHAR(100),
+    date DATE,
+    time VARCHAR(50),
+    venue VARCHAR(255)
+);
+ALTER TABLE appointments AUTO_INCREMENT = 1;
+
+SELECT * FROM appointments;

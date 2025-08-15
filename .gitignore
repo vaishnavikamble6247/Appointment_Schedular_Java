@@ -1,0 +1,25 @@
+# Ignore compiled files
+*.class
+*.jar
+*.war
+*.ear
+
+# Build output folders
+/build/
+/out/
+/target/
+/bin/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+.nbproject/
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
